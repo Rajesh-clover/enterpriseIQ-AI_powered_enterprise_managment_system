@@ -47,7 +47,6 @@ pnpm-debug.log*
 # =========================
 # AI / ML Models
 # =========================
-models/
 checkpoints/
 *.pt
 *.pth
