@@ -75,7 +75,7 @@ enterprise-iq/
 │   │   │   ├── department_repository.py
 │   │   │   ├── document_repository.py
 │   │   │   ├── conversation_repository.py
-│   │   │   └── feedback_repository.py
+│   │   │   └── feedback_repository.pyenterpriseIQ-AI_powered_enterprise_managment_system
 │   │   │
 │   │   ├── ingestion/
 │   │   │   ├── __init__.py
