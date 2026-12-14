@@ -1,0 +1,19 @@
+[project]
+name = "enterpriseiq-ai-powered-enterprise-managment-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vaibhavclover", email = "vaibhav.nhayade@cloverinfotech.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi[standard]>=0.162.5",
+]
+
+[project.scripts]
+enterpriseiq-ai-powered-enterprise-managment-system = "enterpriseiq_ai_powered_enterprise_managment_system:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
